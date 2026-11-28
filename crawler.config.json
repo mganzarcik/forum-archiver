@@ -1,0 +1,51 @@
+{
+  "output": "./site-static",
+  "requestsPerSecond": 10,
+  "skipRules": [
+    {
+      "reason": "admin_interface",
+      "pathIncludes": ["/adm/"]
+    },
+    {
+      "reason": "moderator_panel",
+      "pathIncludes": ["mcp.php"]
+    },
+    {
+      "reason": "search",
+      "pathIncludes": ["search.php"]
+    },
+    {
+      "reason": "user_control_panel",
+      "pathIncludes": ["ucp.php"]
+    },
+    {
+      "reason": "report",
+      "pathIncludes": ["report.php"]
+    },
+    {
+      "reason": "publish_panel",
+      "pathIncludes": ["clanok_publikuj.php"]
+    },
+    {
+      "reason": "posting",
+      "pathIncludes": ["posting.php"]
+    },
+    {
+      "reason": "mutating_mark_action",
+      "queryParamExists": ["mark"]
+    },
+    {
+      "reason": "mutating_action",
+      "queryParamIn": {
+        "mode": ["reply", "post", "quote", "edit", "delete"]
+      }
+    },
+    {
+      "reason": "email_action",
+      "pathEndsWith": ["/memberlist.php"],
+      "queryParamEquals": {
+        "mode": "email"
+      }
+    }
+  ]
+}
