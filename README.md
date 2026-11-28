@@ -1,6 +1,6 @@
 # static-web-gen
 
-POC Node.js static web generator.
+Node.js static web generator.
 
 Current scope:
 
@@ -102,5 +102,3 @@ node src/cli.js scrape https://example.com/forum/ \
   --output ./site-static \
   --session-id phpbb3_sid=existing-session-value
 ```
-
-The architecture is intentionally split into crawler, HTTP, processing, and storage modules so the POC can grow into the full crawler described in `PLAN.md`.
